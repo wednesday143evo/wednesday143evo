@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Shivam Kumar Singh
-
+> 💡 **"Engineering means innovation — a job is the last option; we build to create jobs."**
 ### Founder @ Bigbise || Backend & Full-Stack Developer || AI & Data Science Enthusiast from India
 
 - 🚀 **Building:** **[Bigbise](https://bigbise.com)** — My tech & digital solutions startup.
